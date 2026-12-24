@@ -1,0 +1,20 @@
+[project]
+name = "rate-limiter-toolkit"
+version = "1.0.0"
+description = "Kit de algoritmos de rate limiting: token bucket, sliding window log/counter, fixed window"
+requires-python = ">=3.11"
+dependencies = ["fastapi", "uvicorn"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "httpx"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,5 @@
+services:
+  rate-limiter:
+    build: .
+    ports:
+      - "8007:8007"
